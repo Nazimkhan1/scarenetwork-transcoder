@@ -1,0 +1,19 @@
+# Recent change made on MySQL on ( 30May 2024 )
+
+mysql> show variables like 'sql_mode';
++---------------+-----------------------------------------------------------------------------------------------------------------------+
+| Variable_name | Value                                                                                                                 |
++---------------+-----------------------------------------------------------------------------------------------------------------------+
+| sql_mode      | ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION |
++---------------+-----------------------------------------------------------------------------------------------------------------------+
+1 row in set (0.00 sec)
+
+SET GLOBAL sql_mode=(SELECT REPLACE(@@sql_mode,'ONLY_FULL_GROUP_BY',''));
+
+SET GLOBAL sql_mode=(SELECT REPLACE(@@sql_mode,'ONLY_FULL_GROUP_BY',''));
+
+sql-mode="STRICT_TRANS_TABLES,NO_ENGINE_SUBSTITUTION"
+
+sql_mode = STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION
+
+Web Help used: https://stackoverflow.com/questions/41887460/select-list-is-not-in-group-by-clause-and-contains-nonaggregated-column-inc/41887524#41887524

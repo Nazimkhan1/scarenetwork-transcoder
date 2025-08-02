@@ -1,0 +1,10 @@
+alias scarenetwork_frontend_backend_crons="ssh -i scarenetwork.pem ubuntu@43.204.209.108"
+alias scarenetwork-redis-mysql="ssh -i scarenetwork.pem ubuntu@13.200.84.12"
+# alias scarenetwork-web-uat="ssh -i scarenetwork.pem ubuntu@52.66.186.239" [STOPPED]
+#db-user : root db-password : super@233
+#test-user : test_user db-password : 25jMJ]28iy1O
+#redis-auth : scareNetwork513
+
+##################################
+main video streaming bucket : sacrenetwork-v1
+Testing Video bucket + CloudFront : sn-master-videos
